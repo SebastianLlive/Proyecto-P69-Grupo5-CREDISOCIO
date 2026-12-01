@@ -1,0 +1,16 @@
+PROYECTO: CrediSocio
+
+DESCRIPCIÓN:
+Sistema de gestión de socios y créditos desarrollado en Java.
+
+ARQUITECTURA:
+Modelo - Vista - Controlador (MVC).
+
+ENTORNO DE DESARROLLO:
+Eclipse IDE.
+
+CONTROL DE VERSIONES:
+Git y GitHub.
+
+EQUIPO:
+Grupo 5.
